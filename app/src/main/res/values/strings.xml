@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">exigecher</string>
+    <string name="apps">Apps</string>
+    <string name="search_hint">Search installed apps…</string>
+    <string name="close">Close</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="select_favorite_app">Select App for Favorite Slot</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="launch">Launch</string>
+    <string name="set_as_default_launcher_title">Set Default Launcher</string>
+    <string name="set_as_default_launcher_message">exigecher is not set as your default launcher. Would you like to set it now?</string>
+    <string name="set_default">Set Default</string>
+    <string name="cancel">Cancel</string>
+    <string name="uninstall_app_prompt">Do you want to uninstall %1$s?</string>
+    <string name="empty_slot">Tap &amp; hold to select app</string>
+</resources>
